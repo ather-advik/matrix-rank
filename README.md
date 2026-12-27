@@ -2,7 +2,7 @@
 
 Estimate numerical matrix rank with row reduction and scale-aware tolerance.
 
-Category: Mathematics. Experimental educational software; AI assistance was used.
+Category: Mathematics. 
 
 ## Run
 
